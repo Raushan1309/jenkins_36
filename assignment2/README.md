@@ -8,7 +8,7 @@ The goal of this assignment is to:
 
 Create different Jenkins jobs for Developer, Testing, and DevOps teams.
 
-Implement Role-Based Access Control (RBAC) so each team has acces![alt text](image-1.png)s only to their jobs.
+Implement Role-Based Access Control (RBAC) so each team has access only to their jobs.
 
 Enable Single Sign-On (SSO) with Google for Jenkins login.
 
@@ -22,7 +22,8 @@ Testing Jobs → test-1, test-2, test-3
 
 DevOps Jobs → devops-1, devops-2, devops-3
 
-![alt text](./images/image1.png)
+<img width="1406" height="652" alt="image" src="https://github.com/user-attachments/assets/0de07aea-3a6c-4f4b-9981-d626c221ed59" />
+
 
 Each job has a simple shell step:
 
