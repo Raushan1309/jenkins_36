@@ -82,17 +82,10 @@ Create OAuth Client ID → Type = Web Application
 Add Authorized Redirect URI:
 
 
-for my case :
-
-Example: http://localhost:8080/securityRealm/finishLogin
-
 🔹 Step 2: Configure Jenkins for OIDC
 
 Manage Jenkins → Configure Global Security → OpenID Connect
 
-Well-Known Config URL →
-
-https://accounts.google.com/.well-known/openid-configuration
 
 Client ID → (from Google)
 
