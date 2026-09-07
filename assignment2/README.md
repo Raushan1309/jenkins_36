@@ -43,7 +43,6 @@ Manage Jenkins → Plugins → Install Role-based Authorization Strategy
 
 Manage Jenkins → Configure Global Security → Select Role-Based Strategy
 
-![alt text](./images/image-6.png)
 
 🔹 Step 4: Create Roles
 
@@ -57,7 +56,8 @@ test-view → ^test-.* → Read only
 
 dev-view → ^dev-.* → Read only
 
-![alt text](./images/image-7.png)
+<img width="1015" height="352" alt="image" src="https://github.com/user-attachments/assets/e584ff78-87f8-4606-a073-a605e06403f7" />
+
 
 🔹 Step 5: Assign Roles
 
