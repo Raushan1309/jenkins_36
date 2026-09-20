@@ -4,7 +4,9 @@ node {
 
     stage('Load Configuration') {
 
-        def config = readProperties file: 'resources/config.properties'
+        checkout scm
+
+        def config = readProperties file: 'Assignment_6/resources/config.properties'
 
         echo "Environment: ${config.ENVIRONMENT}"
         echo "Code Base Path: ${config.CODE_BASE_PATH}"
